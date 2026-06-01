@@ -1,4 +1,3 @@
-package DSA_Java.May21;
 public class Patterns {
     public static void main(String[] args) {
         Solution sol = new Patterns().new Solution();

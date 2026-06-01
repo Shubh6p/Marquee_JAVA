@@ -1,4 +1,4 @@
-package DSA_Java.May22;
+package May22;
 import java.util.*;
 
 public class Pyramid {

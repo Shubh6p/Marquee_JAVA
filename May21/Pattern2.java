@@ -1,4 +1,3 @@
-package DSA_Java.May21;
 import java.util.*;
 
 public class Pattern2 {
